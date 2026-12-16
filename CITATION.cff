@@ -3,7 +3,7 @@ message: If you use this software, please cite it as below.
 title: "shade-cocoa-mapper: mapping shade-grown cocoa with Sentinel-2, applied in Ituri, DRC"
 type: software
 authors:
-  - given-names: Pacifique
+  - given-names: Pacifique Mubamba
     family-names: Madibi
 version: 1.0.0
 date-released: "2026-12-16"

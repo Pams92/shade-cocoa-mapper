@@ -131,7 +131,7 @@ ruff check . && ruff format --check . && pytest
 
 To cite the software or the maps:
 
-> Madibi, P. (2026). *shade-cocoa-mapper: mapping shade-grown cocoa with Sentinel-2, applied in Ituri, DRC* (Version 1.0.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.25305996
+> Madibi, P. M. (2026). *shade-cocoa-mapper: mapping shade-grown cocoa with Sentinel-2, applied in Ituri, DRC* (Version 1.0.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.25305996
 
 That DOI is for version 1.0.0. To link to the project in general, use https://doi.org/10.5281/zenodo.25305995, which always leads to the newest version.
 
@@ -143,4 +143,4 @@ This began as a final project for the GEOG313 course. The research question, stu
 
 AI tools helped with the code. ChatGPT and Perplexity assisted with parts of the original version. Claude rewrote the code for the current version, and proposed the brightness matching, the extra bands and the block-based accuracy test. The author ran the workflow and is responsible for the results.
 
-**Author:** Pacifique Madibi
+**Author:** Pacifique Mubamba Madibi (published as P. Madibi Mubamba in the 2022 paper)

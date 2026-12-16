@@ -9,7 +9,7 @@ description = "Mapping shade-grown cocoa with Sentinel-2 and Random Forest, appl
 readme = "README.md"
 requires-python = ">=3.11"
 license = { file = "LICENSE" }
-authors = [{ name = "Pacifique Madibi" }]
+authors = [{ name = "Pacifique Mubamba Madibi" }]
 dependencies = [
   "geopandas>=1.0",
   "matplotlib",

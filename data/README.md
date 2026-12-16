@@ -19,7 +19,7 @@ To try the workflow without them, run `cocoa-mapper demo`.
 
 - **Cocoa training points:** existing field records from an agroforestry project that ran in the study area from 2009 to 2015. They were not collected by the author.
 - **Cocoa validation fields:** boundaries mapped with GPS during a field campaign in May 2018, about 56 ha in total.
-- **Other land-cover polygons:** collected by the author, Pacifique Madibi.
+- **Other land-cover polygons:** collected by the author, Pacifique Mubamba Madibi.
 
 The two cocoa datasets are described in:
 
