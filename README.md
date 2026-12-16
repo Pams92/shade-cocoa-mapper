@@ -1,6 +1,7 @@
 # shade-cocoa-mapper
 
 [![tests](https://github.com/Pams92/shade-cocoa-mapper/actions/workflows/tests.yml/badge.svg)](https://github.com/Pams92/shade-cocoa-mapper/actions/workflows/tests.yml)
+[![DOI](https://zenodo.org/badge/github/1499759055.svg)](https://doi.org/10.5281/zenodo.25305995)
 [![license: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
 Map shade-grown cocoa from Sentinel-2 satellite imagery.
@@ -128,7 +129,13 @@ ruff check . && ruff format --check . && pytest
 
 ## Citation and license
 
-To cite the software, use "Cite this repository" on GitHub or see [`CITATION.cff`](CITATION.cff). If you use the reference data or build on the approach, please also cite the 2022 paper under [Background](#background). The code is under the [MIT license](LICENSE); see the [data notes](data/README.md) for the reference samples.
+To cite the software or the maps:
+
+> Madibi, P. (2026). *shade-cocoa-mapper: mapping shade-grown cocoa with Sentinel-2, applied in Ituri, DRC* (Version 1.0.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.25305996
+
+That DOI is for version 1.0.0. To link to the project in general, use https://doi.org/10.5281/zenodo.25305995, which always leads to the newest version.
+
+If you use the reference data or build on the approach, please also cite the 2022 paper under [Background](#background). The code is under the [MIT license](LICENSE); see the [data notes](data/README.md) for the reference samples.
 
 ## Authorship and use of AI tools
 

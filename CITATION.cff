@@ -8,6 +8,14 @@ authors:
 version: 1.0.0
 date-released: "2026-12-16"
 license: MIT
+doi: 10.5281/zenodo.25305996
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25305996
+    description: Version 1.0.0
+  - type: doi
+    value: 10.5281/zenodo.25305995
+    description: All versions (leads to the newest)
 repository-code: https://github.com/Pams92/shade-cocoa-mapper
 abstract: >-
   Maps shade-grown cocoa from cloud-masked Sentinel-2 composites with a Random
