@@ -1,0 +1,10 @@
+{
+  "no imagery": 0,
+  "agriculture": 1,
+  "cocoa": 2,
+  "primary forest": 3,
+  "savanna": 4,
+  "secondary forest": 5,
+  "urban": 6,
+  "water": 7
+}

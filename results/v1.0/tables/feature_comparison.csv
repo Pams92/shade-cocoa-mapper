@@ -1,0 +1,9 @@
+inputs,accuracy_overall,precision_cocoa,recall_cocoa,f1_cocoa,year
+bands,0.7763,0.6760,0.8150,0.7390,2018
+indices,0.6930,0.5719,0.7150,0.6355,2018
+bands+indices,0.7787,0.6885,0.8139,0.7459,2018
+four original bands,0.7438,0.6568,0.7692,0.7085,2018
+bands,0.8093,0.7052,0.8172,0.7570,2019
+indices,0.7317,0.5577,0.6599,0.6045,2019
+bands+indices,0.8093,0.7058,0.8039,0.7516,2019
+four original bands,0.7645,0.6451,0.7392,0.6889,2019

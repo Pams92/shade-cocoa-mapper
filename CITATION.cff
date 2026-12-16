@@ -1,0 +1,41 @@
+cff-version: 1.2.0
+message: If you use this software, please cite it as below.
+title: "shade-cocoa-mapper: mapping shade-grown cocoa with Sentinel-2, applied in Ituri, DRC"
+type: software
+authors:
+  - given-names: Pacifique
+    family-names: Madibi
+version: 1.0.0
+date-released: "2026-12-16"
+license: MIT
+repository-code: https://github.com/Pams92/shade-cocoa-mapper
+abstract: >-
+  Maps shade-grown cocoa from cloud-masked Sentinel-2 composites with a Random
+  Forest classifier. Applied in and around Ituri Province, Democratic Republic
+  of the Congo, for 2018 and 2019.
+keywords:
+  - cocoa
+  - agroforestry
+  - Sentinel-2
+  - remote sensing
+  - random forest
+  - Ituri
+  - Democratic Republic of the Congo
+references:
+  - type: article
+    title: >-
+      Détection automatique et cartographie des champs de cacaoyers sous-ombrage
+      en zone forestière tropicale à l'aide d'images Landsat dans la Province de
+      l'Ituri en République Démocratique du Congo
+    authors:
+      - given-names: Jean-Paul
+        family-names: Kibambe Lubamba
+      - given-names: Pacifique
+        family-names: Madibi Mubamba
+    journal: Revue Africaine d'Environnement et d'Agriculture
+    year: 2022
+    volume: 5
+    issue: 1
+    start: 2
+    end: 12
+    url: https://www.ajol.info/index.php/rafea/article/view/240235

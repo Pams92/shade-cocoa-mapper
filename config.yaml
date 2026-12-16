@@ -1,0 +1,32 @@
+# Settings for the cocoa mapping workflow. Paths are relative to this file.
+
+# The training and validation files are available on request: see data/README.md.
+data:
+  aoi: data/aoi.geojson
+  training_cocoa: data/training_cocoa.geojson   # points with "class" and "year"
+  training_other: data/training_other.geojson   # polygons with "class"
+  validation_cocoa: data/validation_cocoa.geojson
+  validation_other: null                        # optional: non-cocoa reference polygons
+output_dir: outputs
+
+years: [2018, 2019]
+
+imagery:
+  stac_url: https://earth-search.aws.element84.com/v1
+  collection: sentinel-2-l2a
+  bands: [blue, green, red, rededge1, rededge2, rededge3, nir, nir08, swir16, swir22]
+  cloud_band: scl
+  clear_scl_codes: [4, 5, 6, 11]     # vegetation, bare, water, snow
+  max_cloud: 40                      # scene-level limit (%); SCL then masks each pixel
+  scenes_per_tile: 8                 # scenes for EACH Sentinel-2 tile, not in total
+  match_brightness: true             # even out differences between satellite passes
+  resolution: 20                     # metres; 100 for a quick trial, 10 is the finest
+  epsg: 32635                        # UTM 35N
+
+model:
+  features: bands+indices  # or: bands, indices
+  n_estimators: 300
+  repeats: 10         # how many times the 4-fold split is repeated
+  folds: 4            # 4 folds = 75% training / 25% held out
+  block_size_m: 5000  # samples in the same block are never split across folds
+  random_state: 42
